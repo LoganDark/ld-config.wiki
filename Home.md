@@ -22,4 +22,7 @@ newConfigObject.correctCrossPortalEntityRendering = entryCorrectCrossPortalEntit
 newConfigObject.loadFewerChunks = entryLoadFewerChunks.getValue();
 newConfigObject.multiThreadedNetherPortalSearching = entryMultiThreadedNetherPortalSearching.getValue();
 newConfigObject.edgelessSky = entryEdgelessSky.getValue();
-newConfigObject.reversibleNetherPortalLinking = entryReversibleNetherPortalLinking.getValue();```
+newConfigObject.reversibleNetherPortalLinking = entryReversibleNetherPortalLinking.getValue();
+```
+
+Check out [[Usage]] for instructions on how to get started!
