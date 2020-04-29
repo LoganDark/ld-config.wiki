@@ -7,7 +7,7 @@ Features:
 - Pretty printed config file (it's still JSON though)
 - It's super easy and quick to use
 
-It's meant to get you working on your mod, rather than the specifics of its config screen, and also to prevent you from creating repetitive code like this mess:
+It's meant to make creating configuration files easy and safe, and also to prevent you from creating repetitive code like this mess:
 
 ```java
 newConfigObject.maxPortalLayer = entryMaxPortalLayer.getValue();
